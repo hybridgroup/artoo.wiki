@@ -22,11 +22,12 @@ Sphero
 - Collision events
 - Power events
 
+Roomba
+
+
 ### Future Hardware
 
 Here is the "wish list" of devices we want to support:
-
-Roomba
 
 3DR
 
