@@ -6,7 +6,20 @@ You will almost surely want to use a socket to serial proxy software to connect 
 
 http://www.dest-unreach.org/socat/
 
-Flexible Linux command line utility, all params can be passed via command line.
+Flexible command line utility, all params can be passed via command line.
+
+[Windows version](http://blog.gentilkiwi.com/programmes/socat#englishversion)
+
+Examples:
+
+Arduino
+~~~
+$ socat -d -d -d TCP-LISTEN:8023,fork /dev/ttyACM0,raw,b57600,nonblock
+~~~
+Sphero
+~~~
+$ socat TCP-LISTEN:8023,fork /dev/rfcomm1,raw,b115200,echo=0
+~~~
 
 ### Tinkerproxy2
 
@@ -19,4 +32,3 @@ Supports both Windows/OSX, but only tested on OSX so far. Command line utility, 
 http://members.iinet.net.au/~mgl/MartysPlace/MultiCom.html
 
 This an OSX only stand-alone application. Easy to setup/use. but only supports connecting to a single port at at time.
-
