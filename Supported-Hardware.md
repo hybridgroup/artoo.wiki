@@ -24,6 +24,8 @@ Sphero
 
 Roomba
 
+- Movement
+- Sound generation
 
 ### Future Hardware
 
