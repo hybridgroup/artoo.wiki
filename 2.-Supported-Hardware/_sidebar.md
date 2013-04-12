@@ -2,7 +2,7 @@
 ### [[☰|2.-Supported-Hardware]] 2. Supported-Hardware
 ---
 0. [[Current Hardware|2.1.-Current-Hardware]]
-    0. [[/Users/solojavier/Documents/github/artoo.wiki/2. Supported Hardware/2.1. Current Hardware/2.1.1. Supported|/Users/solojavier/Documents/github/artoo.wiki/2.-Supported-Hardware/2.1.-Current-Hardware/2.1.1.-Supported]] ⚑
+    0. [[Supported Devices|2.1.1.-Supported-Devices]]
     0. [[ARDrone|2.1.2.-ARDrone]]
     0. [[Arduino|2.1.3.-Arduino]]
     0. [[Roomba|2.1.4.-Roomba]]
