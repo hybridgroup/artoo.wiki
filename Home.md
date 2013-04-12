@@ -1,5 +1,5 @@
 ### [[☰|1.-Contributing]] 1. Contributing
-0. [[1. Contributing/1.1|1.-Contributing/1.1]] ⚑
+0. [[1. Contributing/1.1|1.1-Introduction]] ⚑
 0. [[1. Contributing/1.2|1.-Contributing/1.2]] ⚑
 0. [[1. Contributing/1.3|1.-Contributing/1.3]] ⚑
 0. [[1. Contributing/1.4|1.-Contributing/1.4]] ⚑
