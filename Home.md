@@ -13,7 +13,6 @@
     0. [[Roomba|2.1.4.-Roomba]]
     0. [[Sphero|2.1.5.-Sphero]]
 0. [[Future Hardware|2.2.-Future-Hardware]]
-    0. [[Devices To Support|2.2.1.-Devices-To-Support]]
 
 ### [[☰|3.-Troubleshooting]] 3. Troubleshooting
 0. [[Socket To Serial Proxies|3.1.-Socket-To-Serial-Proxies]]
