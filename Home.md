@@ -1,26 +1,12 @@
-## Artoo
 
-### Socket to Serial Proxy
+### [[☰|1.-Contributing]] 1. Contributing
+0. [[/Users/solojavier/Documents/github/artoo.wiki/1. Contributing/1.1|/Users/solojavier/Documents/github/artoo.wiki/1.-Contributing/1.1]] ⚑
+0. [[/Users/solojavier/Documents/github/artoo.wiki/1. Contributing/1.2|/Users/solojavier/Documents/github/artoo.wiki/1.-Contributing/1.2]] ⚑
+0. [[/Users/solojavier/Documents/github/artoo.wiki/1. Contributing/1.3|/Users/solojavier/Documents/github/artoo.wiki/1.-Contributing/1.3]] ⚑
+0. [[/Users/solojavier/Documents/github/artoo.wiki/1. Contributing/1.4|/Users/solojavier/Documents/github/artoo.wiki/1.-Contributing/1.4]] ⚑
 
-You will surely want to setup a socket to serial proxy to communicate with any hardware that only supports a serial interface. Here are a few resources to get you hooked up:
+### [[☰|2.-Supported]] 2. Supported
 
-[https://github.com/hybridgroup/artoo/wiki/Socket-To-Serial-Proxies](https://github.com/hybridgroup/artoo/wiki/Socket-To-Serial-Proxies)
-
-### Arduino
-
-Here is information regarding how to connect to Arduino-based hardware using Artoo:
-
-[https://github.com/hybridgroup/artoo/wiki/Arduino](https://github.com/hybridgroup/artoo/wiki/Arduino)
-
-### Sphero
-
-Here is information regarding how to connect to Sphero hardware using Artoo:
-
-[https://github.com/hybridgroup/artoo/wiki/Sphero](https://github.com/hybridgroup/artoo/wiki/Sphero)
-
-### Parrot ARDrone 2.0
-
-Here is information regarding how to connect to Parrot's ARDrone 2.0 hardware using Artoo:
-
-[https://github.com/hybridgroup/artoo/wiki/ARDrone](https://github.com/hybridgroup/artoo/wiki/ARDrone)
-
+### [[☰|3.-Troubleshooting]] 3. Troubleshooting
+0. [[/Users/solojavier/Documents/github/artoo.wiki/3. Troubleshooting/3.1|/Users/solojavier/Documents/github/artoo.wiki/3.-Troubleshooting/3.1]] ⚑
+0. [[/Users/solojavier/Documents/github/artoo.wiki/3. Troubleshooting/3.2|/Users/solojavier/Documents/github/artoo.wiki/3.-Troubleshooting/3.2]] ⚑
