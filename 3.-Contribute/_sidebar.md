@@ -1,5 +1,5 @@
 
-### [[☰|1.-Contributing]] 1. Contributing
+### [[☰|3.-Contribute]] 3. Contribute
 ---
 0. [[Introduction|1.1.-Introduction]]
 0. [[Submitting Code|1.2.-Submitting-Code]]
