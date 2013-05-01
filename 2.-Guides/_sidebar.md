@@ -1,5 +1,5 @@
 
 ### [[☰|2.-Guides]] 2. Guides
 ---
-0. [[Communication With Devices|2.1-Communication-With-Devices]]
-0. [[Drivers|2.2.-Drivers]]
+0. [[/home/javier/Documents/github/artoo.wiki/2. Guides/2.1 Communication With Devices|/home/javier/Documents/github/artoo.wiki/2.-Guides/2.1-Communication-With-Devices]]
+0. [[/home/javier/Documents/github/artoo.wiki/2. Guides/2.2. Drivers|/home/javier/Documents/github/artoo.wiki/2.-Guides/2.2.-Drivers]]
