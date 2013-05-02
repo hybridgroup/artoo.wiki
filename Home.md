@@ -7,8 +7,8 @@
     0. [[ARDrone|1.3.4.-ARDrone]]
 
 ### [[☰|2.-Guides]] 2. Guides
-0. [[/home/javier/Documents/github/artoo.wiki/2. Guides/2.1 Communication With Devices|/home/javier/Documents/github/artoo.wiki/2.-Guides/2.1-Communication-With-Devices]]
-0. [[/home/javier/Documents/github/artoo.wiki/2. Guides/2.2. Drivers|/home/javier/Documents/github/artoo.wiki/2.-Guides/2.2.-Drivers]]
+0. [[Communication With Devices|2.1-Communication-With-Devices]]
+0. [[Drivers|2.2.-Drivers]]
 
 ### [[☰|3.-Reference]] 3. Reference
 0. [[Architecture|3.1.-Architecture]]
@@ -16,10 +16,10 @@
 
 ### [[☰|4.-Support]] 4. Support
 0. [[Contact|4.1.-Contact]]
-0. [[/home/javier/Documents/github/artoo.wiki/4. Support/4.2. Troubleshooting|/home/javier/Documents/github/artoo.wiki/4.-Support/4.2.-Troubleshooting]]
+0. [[Troubleshooting|4.2.-Troubleshooting]]
     0. [[Socket To Serial Proxies|3.1.-Socket-To-Serial-Proxies]]
     0. [[Ubuntu USB To Serial Interface|3.2.-Ubuntu-USB-To-Serial-Interface]]
-0. [[/home/javier/Documents/github/artoo.wiki/4. Support/4.3. FAQ|/home/javier/Documents/github/artoo.wiki/4.-Support/4.3.-FAQ]]
+0. [[FAQ|4.3.-FAQ]]
 
 ### [[☰|5.-Contribute]] 5. Contribute
 0. [[Introduction|5.1.-Introduction]]
