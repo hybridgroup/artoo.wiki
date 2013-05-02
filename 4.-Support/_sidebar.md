@@ -4,4 +4,4 @@
 0. [[Troubleshooting|4.2.-Troubleshooting]]
     0. [[Socket To Serial Proxies|3.1.-Socket-To-Serial-Proxies]]
     0. [[Ubuntu USB To Serial Interface|3.2.-Ubuntu-USB-To-Serial-Interface]]
-0. [[/home/javier/Documents/github/artoo.wiki/4. Support/4.3. FAQ|/home/javier/Documents/github/artoo.wiki/4.-Support/4.3.-FAQ]]
+0. [[FAQ|4.3.-FAQ]]
