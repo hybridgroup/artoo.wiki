@@ -1,3 +1,3 @@
 
-### [[☰|2.-Guides]] 2. Guides
+### [[☰|2.-Guides.md]] 2. Guides.md
 ---
