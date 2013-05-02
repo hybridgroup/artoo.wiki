@@ -9,6 +9,8 @@
     0. [[ARDrone|1.3.4.-ARDrone]]
 
 ### [[☰|2.-Guides.md]] 2. Guides.md
+0. [[Communication With Devices|2.1-Communication-With-Devices]]
+0. [[Communication With Devices|2.2.-Communication-With-Devices]]
 
 ### [[☰|3.-Reference.md]] 3. Reference.md
 0. [[Architecture|3.1.-Architecture]]
