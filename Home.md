@@ -9,7 +9,7 @@
     0. [[ARDrone|1.3.4.-ARDrone]]
 
 ### [[☰|2.-Guides.md]] 2. Guides.md
-0. [[Communication With Devices|2.1-Communication-With-Devices]]
+0. [[Communication With Devices|2.1.-Communication-With-Devices]]
 0. [[Drivers|2.2.-Drivers]]
 
 ### [[☰|3.-Reference.md]] 3. Reference.md
